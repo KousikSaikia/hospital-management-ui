@@ -1,16 +1,17 @@
 import { Route, Routes, Navigate } from 'react-router-dom'
-import { useAuth } from '../context/AuthContext'
-import ProtectedRoute from './ProtectedRoute'
+import { useAuth } from './context/AuthContext'
+import ProtectedRoute from './components/ProtectedRoute'
+import Navbar from './components/Navbar'
 
 // Pages
-import Dashboard from '../pages/Dashboard'
-import Login from '../pages/Login'
-import Register from '../pages/Register'
-import PatientList from '../pages/PatientList'
-import PatientRegister from '../pages/PatientRegister'
-import PatientProfile from '../pages/PatientProfile'
-import DoctorList from '../pages/DoctorList'
-import Unauthorized from '../pages/Unauthorized'
+import Dashboard from './pages/Dashboard'
+import Login from './pages/Login'
+import Register from './pages/Register'
+import PatientList from './pages/PatientList'
+import PatientRegister from './pages/PatientRegister'
+import PatientProfile from './pages/PatientProfile'
+import DoctorList from './pages/DoctorList'
+import Unauthorized from './pages/Unauthorized'
 
 function App() {
   const { isAuthenticated } = useAuth()
