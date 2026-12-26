@@ -5,9 +5,9 @@ import { useAuth } from '../context/AuthContext'
 import {
   Stethoscope,
   Calendar,
+  ClipboardList,
   FileText,
   Image,
-  Prescription,
   AlertCircle,
   Save,
   Plus,
@@ -395,7 +395,7 @@ const PatientProfile = () => {
               {/* Prescriptions Section */}
               <div className="mb-8">
                 <h3 className="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
-                  <Prescription className="w-5 h-5 text-green-600" /> Prescriptions
+                  <ClipboardList className="w-5 h-5 text-green-600" /> Prescriptions
                 </h3>
 
                 {canWrite && (
